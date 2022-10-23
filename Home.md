@@ -15,7 +15,7 @@ ___
 
 ### Fases de creación
 
-+ Fase 1 - Planeación y diseño]
++ Fase 1 - Planeación y diseño
 + Fase 2 - Implementación API dummy
 + Fase 3 - Implementación API REST
 
