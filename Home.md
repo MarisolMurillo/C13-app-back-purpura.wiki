@@ -15,7 +15,7 @@ ___
 
 ### Fases de creación
 
-+ Fase 1 - Planeación y diseño
++ Fase 1 - [Planeación y diseño](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/Fase-1.-Planeaci%C3%B3n-y-dise%C3%B1o)
 + Fase 2 - Implementación API dummy
 + Fase 3 - Implementación API REST
 
