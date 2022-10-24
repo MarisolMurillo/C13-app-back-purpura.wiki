@@ -10,15 +10,35 @@
 
 Se usará GitHub como herramienta de administración de proyecto, historias de usuario y la metodología ágil SCRUM, esto implica que tendremos: product owner, scrum master, development teams y algunas de las ceremonias tales como Planning, daily, sprint review o sprint retrospective. La consulta de las diferentes herramientas que GitHub tiene para esto, es punto a evaluar estipulado en las rúbricas de evaluación.
 
-
+***
 
 Modelos | Entidades 
 --|--
-usuario | user
-artículo | article
-noticia | novelty
-curso | course
-carrera | career
+usuario | [user]()
+artículo | [article]()
+noticia | [novelty]()
+curso | [course]()
+carrera | [career]()
 
+ ***
+Lógica del negocio
+* [usuario público]()
+* [usuario estudiante]()
+* [usuario administrado]()
 
+***
+
+Servicios - endpoints
+* [/api/users]()
+* [/api/auth]()
+* [/api/articles]()
+* [/api/novelties]()
+* [/api/courses]()
+* [/api/careers]()
+
+***
+
+Recursos
+* [Software para diagramación](https://app.diagrams.net/)
+* [GitHub](https://github.com/)
 
