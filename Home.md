@@ -32,9 +32,9 @@ ___
 Color que transmite sensibilidad, delicadeza, elegancia, lujo o espiritualidad. Es el resultado de la mezcla del color rojo y el azul, se asocia a la elegancia, la sensibilidad o incluso a la magia. Es muy utilizado en el ámbito de la publicidad para remarcar la distinción o el lujo.
 También en sinónimo de inclusión y feminismo.
 
-HTML | #870074
+HTML | ``#870074``
 -- | --
-RGB | (135, 0, 116)
+RGB | (`135, 0, 116`)
 
 
 
