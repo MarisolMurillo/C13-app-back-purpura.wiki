@@ -18,7 +18,7 @@ usuario | [user](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/Mod
 artículo | [article](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/Modelos--Entidades#art%C3%ADculo-article)
 noticia | [novelty](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/Modelos--Entidades#noticia-novelty)
 curso | [course](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/Modelos--Entidades#curso-course)
-carrera | [career]()
+carrera | [career](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/Modelos--Entidades#carrera-career)
 
  ***
 Lógica del negocio
