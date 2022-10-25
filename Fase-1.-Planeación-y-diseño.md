@@ -31,7 +31,7 @@ Lógica del negocio
 Servicios - endpoints
 * [/api/users](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/Servicios---endpoints#usuarios-apiusers)
 * [/api/auth](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/Servicios---endpoints#autentificaci%C3%B3n-apiauth)
-* [/api/articles]()
+* [/api/articles](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/Servicios---endpoints#art%C3%ADculos-apiarticles)
 * [/api/novelties]()
 * [/api/courses]()
 * [/api/careers]()
