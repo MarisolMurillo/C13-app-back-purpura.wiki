@@ -12,7 +12,7 @@ Se usará GitHub como herramienta de administración de proyecto, historias de u
 
 ***
 
-Modelos | Entidades 
+Modelos | Entidades
 --|--
 usuario | [user](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/Modelos--Entidades#usuario-user)
 artículo | [article](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/Modelos--Entidades#art%C3%ADculo-article)
