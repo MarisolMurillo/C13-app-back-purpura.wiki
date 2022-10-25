@@ -1,4 +1,4 @@
-Es recomendado mirar el cuadro resumen antes de realizar interacciones [formas de enviar y recibir datos en las peticiones]().
+Es recomendado mirar el cuadro resumen antes de realizar interacciones [formas de enviar y recibir datos en las peticiones](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/Formas-de-enviar-y-recibir-datos-en-las-peticiones/_edit).
 
 ### Usuarios ``/api/users``
 
