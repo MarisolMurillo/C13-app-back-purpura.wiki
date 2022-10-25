@@ -24,7 +24,7 @@ carrera | [career](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/M
 Lógica del negocio
 * [usuario público](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/L%C3%B3gica-del-negocio#el-usuario-p%C3%BAblico-sin-rol-puede)
 * [usuario estudiante](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/L%C3%B3gica-del-negocio#el-usuario-estudiante-student_role-puede)
-* [usuario administrado]()
+* [usuario administrado](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/L%C3%B3gica-del-negocio#el-usuario-administradoradmin_role-puede)
 
 ***
 
