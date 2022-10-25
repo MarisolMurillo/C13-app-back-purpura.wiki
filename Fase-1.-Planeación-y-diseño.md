@@ -17,7 +17,7 @@ Modelos | Entidades
 usuario | [user](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/Modelos--Entidades#usuario-user)
 artículo | [article](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/Modelos--Entidades#art%C3%ADculo-article)
 noticia | [novelty](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/Modelos--Entidades#noticia-novelty)
-curso | [course]()
+curso | [course](https://github.com/MarisolMurillo/C13-app-back-purpura/wiki/Modelos--Entidades#curso-course)
 carrera | [career]()
 
  ***
