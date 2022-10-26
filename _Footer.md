@@ -1,1 +1,0 @@
-[Diagrama Relación - Entidades](https://github.com/MarisolMurillo/C13-app-back-purpura.wiki.git)
